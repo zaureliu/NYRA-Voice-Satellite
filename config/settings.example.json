@@ -1,0 +1,20 @@
+{
+  "nyra": {
+    "http_endpoint": "<NYRA_BACKEND_URL>",
+    "ws_endpoint": "<NYRA_WS_URL>"
+  },
+  "bridge": {
+    "bind_host": "<VOICE_BRIDGE_HOST>",
+    "port": "<VOICE_BRIDGE_PORT>",
+    "allow_lan": false
+  },
+  "audio": {
+    "input_device_id": null,
+    "output_device_id": null
+  },
+  "privacy": {
+    "persist_transcripts": false,
+    "save_raw_audio": false,
+    "debug_transcript_logging": false
+  }
+}

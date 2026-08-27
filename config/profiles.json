@@ -1,0 +1,22 @@
+{
+  "profiles": {
+    "low_latency": {
+      "description": "Menor speech-to-NYRA possivel",
+      "audio": { "frame_ms": 10 },
+      "voice": { "beam_size": 1, "endpointing_ms": 300, "partials_enabled": true },
+      "dsp": { "noise_suppression_enabled": false }
+    },
+    "balanced": {
+      "description": "Recomendado",
+      "audio": { "frame_ms": 20 },
+      "voice": { "beam_size": 5, "endpointing_ms": 400, "partials_enabled": true }
+    },
+    "max_quality": {
+      "description": "Precisao maior, latencia aceitavel",
+      "audio": { "frame_ms": 20 },
+      "voice": { "beam_size": 5, "endpointing_ms": 550, "partials_enabled": true },
+      "dsp": { "noise_suppression_enabled": true }
+    }
+  },
+  "default": "balanced"
+}

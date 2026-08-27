@@ -1,0 +1,3 @@
+# NYRA Voice Satellite - optional components (installed after probe validation)
+onnxruntime>=1.17        # Silero VAD / openWakeWord ONNX backends
+openwakeword>=0.6        # wake word (optional, probe before use)

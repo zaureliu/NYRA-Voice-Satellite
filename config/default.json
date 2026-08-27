@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "satellite": {
+    "id": "desktop-satellite-01",
+    "display_name": "Desktop",
+    "location": "office"
+  },
+  "nyra": {
+    "http_endpoint": "http://127.0.0.1:8000",
+    "ws_endpoint": "ws://127.0.0.1:8000/api/ws",
+    "connect_on_start": true,
+    "reconnect_backoff_s_min": 1.0,
+    "reconnect_backoff_s_max": 30.0,
+    "request_timeout_s": 200.0
+  },
+  "audio": {
+    "input_device_id": null,
+    "output_device_id": null,
+    "backend_mode": "shared",
+    "sample_rate_capture": 48000,
+    "target_sample_rate": 16000,
+    "channels": 1,
+    "frame_ms": 20,
+    "profile": "balanced"
+  },
+  "voice": {
+    "mode": "always_listening",
+    "language": "pt",
+    "stt_model": "base",
+    "stt_device": "cpu",
+    "stt_compute_type": "int8"
+  },
+  "bridge": {
+    "enabled": true,
+    "bind_host": "127.0.0.1",
+    "port": 8977,
+    "protocol": "http",
+    "health_path": "/health",
+    "auto_start": true,
+    "auto_reconnect": true,
+    "reconnect_interval_s": 4.0,
+    "request_timeout_s": 5.0,
+    "fallback_internal": true,
+    "allow_lan": false
+  }
+}

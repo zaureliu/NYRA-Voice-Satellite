@@ -1,0 +1,3 @@
+# Nenhuma dependência GPU é obrigatória.
+# O runtime público usa Faster-Whisper em CPU/int8 por padrão.
+# Instalação e validação de aceleração específica ficam a cargo do operador.

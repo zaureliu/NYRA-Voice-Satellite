@@ -1,0 +1,74 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Ambiente e configuração local
+.env
+.env.*
+!.env.example
+config/settings.local.json
+settings.local.json
+
+# Runtime e dados privados
+data/
+logs/
+*.log
+.tmp/
+.test-temp/
+temp/
+cache/
+.cache/
+support-bundles/
+support_bundles/
+models/
+downloads/
+*.db
+*.sqlite
+*.sqlite3
+*.pid
+
+# Áudio, transcripts e dumps
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*transcript*.json
+*transcript*.txt
+*.dmp
+
+# Builds e binários
+dist/
+build/
+_internal/
+*.exe
+*.msi
+*.pdb
+*.dll
+*.so
+*.bin
+*.spec.bak
+
+# Modelos e pacotes grandes
+*.onnx
+*.pt
+*.pth
+*.gguf
+*.zip
+*.7z
+*.tar
+*.gz
+
+# IDE e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

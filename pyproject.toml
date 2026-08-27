@@ -1,0 +1,16 @@
+[project]
+name = "nyra-voice-satellite"
+version = "0.1.0"
+description = "NYRA Voice Satellite - Windows voice front-end for NYRA (capture, DSP, VAD, wake word, STT, bridge)"
+requires-python = ">=3.10,<3.13"
+
+[tool.setuptools]
+packages = { find = { include = ["app*"] } }
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
